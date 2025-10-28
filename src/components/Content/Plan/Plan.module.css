@@ -1,0 +1,90 @@
+.plan_wrap{
+    width: 700px;
+    height: 600px;
+}
+
+.plan_info{
+    display: flex;
+    justify-content: space-between;
+}
+.text{
+    font-family: "Barlow Condensed", sans-serif;
+}
+
+.text h3{
+    color: hsl(231, 11%, 63%);
+}
+
+.card_style{
+    width: 200px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+   
+}
+
+
+
+.card_style:hover {
+    border: 1px solid hsl(213, 96%, 18%);
+    background-color: hsl(218, 100%, 97%);
+}
+
+
+.card_active_style {
+    border: 1px solid hsl(213, 96%, 18%);
+    background-color: hsl(218, 100%, 97%);
+    width: 200px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.active_distance{
+    color: hsl(213, 96%, 18%);
+    font-weight: 700;
+}
+
+.month_or_year{
+    background-color:hsl(218, 100%, 97%); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    height: 50px;
+}
+
+
+.customSwitch {
+  background-color: hsl(213, 96%, 18%) !important;  
+  border-color: hsl(213, 96%, 18%)!important;
+}
+
+
+.customSwitch.ant-switch-checked {
+  background-color: hsl(213, 96%, 18%) !important;
+  border-color: hsl(213, 96%, 18%) !important;
+}
+
+
+.customSwitch .ant-switch-handle {
+  background-color: #ffffff !important;
+}
+
+.free_text {
+  color: hsl(213, 96%, 18%);
+  margin: 0;
+  height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: opacity 0.3s, height 0.3s;
+}
+
+.free_text.active {
+  height: auto;
+  opacity: 1;
+}

@@ -1,0 +1,85 @@
+.finish_wrap{
+    width: 700px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+
+}
+.card_contain{
+    background-color: hsl(218, 100%, 97%);
+    min-width: 710px;
+    height: 300px;
+    
+
+}
+
+.card_header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  
+}
+
+.card_header span{
+    color: hsl(213, 96%, 18%);
+    font-weight: 700;
+    font-size: 16px;
+}
+.header_title{
+    display: flex;
+    flex-direction: column;
+}
+
+.header_title a{
+    text-decoration: none;
+    color:   hsl(243, 100%, 62%);
+    transition: 0.3s ease-in-out;
+    width: 47px;
+}
+
+.header_title a:hover{
+
+   border-bottom: 1px solid hsl(243, 100%, 62%);;
+}
+
+.text{
+    font-family: "Barlow Condensed", sans-serif;
+}
+
+.text h3{
+    color: hsl(231, 11%, 63%);
+}
+
+.items_list{
+    display: flex;
+    justify-content: space-between;
+   
+}
+
+.pos_name, .pos_price{
+    display: flex;
+    flex-direction: column;
+}
+
+.pos_name span, .pos_price span{
+   color: hsl(213, 96%, 18%);
+   font-size: 16px;
+   padding-top: 20px;
+}
+
+.total{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.total span {
+    font-size: 24px;
+    color: hsl(213, 96%, 18%);
+}
+
+.total span:last-child {
+     color: hsl(243, 100%, 62%);
+     font-weight: 600;
+}
+
+

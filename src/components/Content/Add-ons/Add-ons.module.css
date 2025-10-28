@@ -1,0 +1,86 @@
+.add_wrap{
+    
+    width: 700px;
+    height: 600px;
+   
+}
+
+.cards_wrap{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    height: 350px;
+    
+}
+.text{
+    font-family: "Barlow Condensed", sans-serif;
+}
+
+.text h3{
+    color: hsl(231, 11%, 63%);
+}
+
+.card{
+    width: 500px;
+    display: flex;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.card:hover{
+    border: 1px solid hsl(243, 100%, 62%);
+    background-color: hsl(218, 100%, 97%);
+}
+
+.active_card{
+    border: 1px solid hsl(243, 100%, 62%);
+    background-color: hsl(218, 100%, 97%);
+}
+
+.card :global(.ant-card-body) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+
+.check{
+
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.preferences{
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    
+}
+.worth{
+
+}
+
+.check :global(.ant-checkbox-inner) {
+  width: 22px; 
+  height: 22px;
+  border-radius: 6px; 
+  border: 2px solid hsl(231, 11%, 63%);
+}
+
+
+.check :global(.ant-checkbox-checked .ant-checkbox-inner) {
+  background-color: hsl(213, 96%, 18%) !important;
+  border-color: hsl(213, 96%, 18%) !important;
+}
+
+
+.check :global(.ant-checkbox-inner::after) {
+  width: 6px;
+  height: 10px;
+  top: 45%;
+  left: 25%;
+}

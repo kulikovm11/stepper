@@ -1,0 +1,25 @@
+.success_wrap{
+     width: 700px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.success_wrap h1{
+    color: hsl(213, 96%, 18%);
+    letter-spacing: 2px;
+}
+
+.success_wrap p{
+    color:hsl(231, 11%, 63%);
+    font-size: 18px;
+    width: 500px;
+    text-align: center;
+    
+}
+
+.success_wrap img:hover{
+    cursor: pointer;
+}

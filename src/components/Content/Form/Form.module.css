@@ -1,0 +1,25 @@
+
+
+.form_wrap{
+    width: 700px;
+    height: 600px;
+}
+.form_style{
+    min-width: 500px;
+    max-height: 600px;
+    margin-top: 40px;
+    
+}
+.form_style Input{
+    height: 50px;
+}
+
+.text{
+    font-family: "Barlow Condensed", sans-serif;
+}
+
+.text h3{
+    color: hsl(231, 11%, 63%);
+}
+
+
